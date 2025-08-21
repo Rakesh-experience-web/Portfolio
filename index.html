@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RAKESH R — Portfolio</title>
+    <meta name="description" content="Portfolio of RAKESH R — Aspiring full‑stack developer passionate about building scalable web apps and solving real‑world problems with clean, efficient code." />
+    <meta name="theme-color" content="#000000" />
+
+    <meta property="og:title" content="RAKESH R — Portfolio" />
+    <meta property="og:description" content="Aspiring full‑stack developer focused on scalable, practical digital solutions." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/og.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="theme-dark">
+    <canvas id="bg" aria-hidden="true"></canvas>
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="logo" href="#home" aria-label="Home">
+        <span class="glitch" data-text="RR">RR</span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-controls="primary-nav" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M3 6h18v2H3V6Zm0 5h18v2H3v-2Zm0 5h18v2H3v-2Z"/></svg>
+      </button>
+      <nav id="primary-nav" class="site-nav" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+      </nav>
+      <div class="cta-group">
+        <a class="icon-btn" href="mailto:rakeshxx125869@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5L4 8V6l8 5 8-5v2Z"/></svg>
+        </a>
+        <a class="icon-btn" href="https://linkedin.com/in/rakesh-r-2263b32a1" target="_blank" rel="noreferrer noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.34 18H6V9h2.34v9ZM7.17 7.88A1.36 1.36 0 1 1 7.2 5.17a1.36 1.36 0 0 1-.03 2.71ZM18 18h-2.32v-4.59c0-1.09-.02-2.49-1.52-2.49s-1.76 1.19-1.76 2.41V18H10V9h2.23v1.23h.03c.31-.6 1.06-1.23 2.18-1.23 2.33 0 2.76 1.54 2.76 3.55V18Z"/></svg>
+        </a>
+        <a class="icon-btn" href="https://leetcode.com/u/Rakesh_triesto_Code/" target="_blank" rel="noreferrer noopener" aria-label="LeetCode">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M9.42 18.74 5.25 14.6a3.32 3.32 0 0 1 0-4.66l4.21-4.13a3.3 3.3 0 0 1 4.62 0l.24.24a.9.9 0 0 1-1.28 1.28l-.24-.24a1.49 1.49 0 0 0-2.06 0L6.53 11a1.52 1.52 0 0 0 0 2.13l3.89 3.81a1.49 1.49 0 0 0 2.06 0l3.16-3.1h-3.16a.9.9 0 1 1 0-1.79h5.31c.79 0 1.18.96.62 1.53l-4.6 4.5a3.3 3.3 0 0 1-4.59.16Z"/></svg>
+        </a>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero section" aria-label="Hero">
+        <div class="grid">
+          <div class="intro">
+            <p class="eyebrow">Full‑Stack Developer in the making</p>
+            <h1 class="headline">RAKESH <span class="outline">R</span></h1>
+            <p class="lede">I design and ship clean, scalable web apps—balancing solid algorithms with crisp UX. Eager to learn fast, build faster, and turn problems into production‑ready solutions.</p>
+            <div class="hero-cta">
+              <a class="btn primary" href="mailto:rakeshxx125869@gmail.com">Email Me</a>
+              <a class="btn ghost" href="https://linkedin.com/in/rakesh-r-2263b32a1" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+              <a class="btn ghost" href="https://leetcode.com/u/Rakesh_triesto_Code/" target="_blank" rel="noreferrer noopener">LeetCode</a>
+              <a class="btn ghost" href="#projects">Projects</a>
+            </div>
+          </div>
+          <div class="orbital">
+            <div class="sphere" id="sphere" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section reveal" aria-label="About">
+        <div class="section-head">
+          <h2>About</h2>
+          <span class="bar"></span>
+        </div>
+        <p class="copy">I’m an aspiring full‑stack developer with a product mindset—curious, fast‑learning, and focused on building things people actually use. I turn rough ideas into clean, performant web apps with an eye for detail and a bias for action. Currently seeking opportunities where I can contribute on real projects, learn from strong teams, and level up rapidly.</p>
+      </section>
+
+      <section id="stack" class="section reveal" aria-label="Tech Stack">
+        <div class="section-head">
+          <h2>Tech Stack</h2>
+          <span class="bar"></span>
+        </div>
+        <div class="stack-grid">
+          <article class="stack-card">
+            <div class="ico" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 3 4 5 0 8 5 2 5 4 0 7"/><path d="M6 18c4 2 8 2 12 0"/></svg>
+            </div>
+            <h3>Java</h3>
+            <p>OOP, collections, and fundamentals for backend‑ready code.</p>
+          </article>
+          <article class="stack-card">
+            <div class="ico" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="18" height="18" rx="4"/></svg>
+            </div>
+            <h3>JavaScript</h3>
+            <p>ES6+, async patterns, DOM work, and interactive UIs.</p>
+          </article>
+          <article class="stack-card">
+            <div class="ico" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8l-3-3 3-3"/><path d="M18 2l3 3-3 3"/><path d="M8 21h8"/></svg>
+            </div>
+            <h3>HTML</h3>
+            <p>Semantic, accessible markup with clean structure.</p>
+          </article>
+          <article class="stack-card">
+            <div class="ico" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16M4 10h10M4 16h16M4 22h10"/></svg>
+            </div>
+            <h3>CSS</h3>
+            <p>Responsive layouts, modern CSS, and polished dark UIs.</p>
+          </article>
+          <article class="stack-card">
+            <div class="ico" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"/></svg>
+            </div>
+            <h3>SQL</h3>
+            <p>Relational modeling, queries, and joins for data‑driven apps.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="education" class="section reveal" aria-label="Education">
+        <div class="section-head">
+          <h2>Education</h2>
+          <span class="bar"></span>
+        </div>
+        <div class="timeline">
+          <article class="card">
+            <header>
+              <h3>St. Joseph's College Of Engineering</h3>
+              <span class="meta">Chennai, Tamil Nadu · B.E. Computer Science and Engineering · Sep 2023</span>
+            </header>
+            <ul class="bullets">
+              <li>Member of House Of Programming Expertise (ELITE)</li>
+              <li>Selected among the top 10 teams for SAP HACKFEST 2025 in Tamil Nadu</li>
+              <li><strong>CGPA:</strong> 9.05</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section reveal" aria-label="Experience">
+        <div class="section-head">
+          <h2>Experience</h2>
+          <span class="bar"></span>
+        </div>
+        <div class="timeline">
+          <article class="card">
+            <header>
+              <h3>Anna University — Centre for Entrepreneurship Development (CED)</h3>
+              <span class="meta">Intern · Apr 2025 – May 2025 · Chennai, Tamil Nadu</span>
+            </header>
+            <p>Co‑built <strong>CartPilot</strong>, a smart supermarket navigation concept, while learning to convert ideas into lean, testable product slices. Practiced customer‑first thinking, quick iteration, and structured problem‑solving.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section reveal" aria-label="Projects">
+        <div class="section-head">
+          <h2>Projects</h2>
+          <span class="bar"></span>
+        </div>
+        <div class="cards">
+          <article class="card project">
+            <header>
+              <h3>CartPilot — Smart Supermarket Navigation</h3>
+              <span class="meta">Graph modeling · Dijkstra · Dynamic rendering</span>
+            </header>
+            <p>In‑store navigation that optimizes shopper routes from a shopping list. Models supermarket layouts as graphs and applies Dijkstra’s shortest path to generate efficient aisle‑by‑aisle paths. Built dynamic map rendering, real‑time path recalculation, and product‑to‑aisle mapping.</p>
+            <ul class="tags">
+              <li>Algorithms</li>
+              <li>Graphs</li>
+              <li>Frontend</li>
+            </ul>
+          </article>
+
+          <article class="card project">
+            <header>
+              <h3>Oviboard — A Simple Whiteboard</h3>
+              <span class="meta">HTML5 Canvas · Export to PNG</span>
+            </header>
+            <p>Web‑based whiteboard using HTML, CSS, and JavaScript that supports freehand drawing and saving work as images. Leverages the Canvas API for smooth, responsive drawing with a clean UI across devices.</p>
+            <ul class="tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+
+          <article class="card project">
+            <header>
+              <h3>StreetDeal — Local Vendor Discovery (Frontend)</h3>
+              <span class="meta">React Native · Dark UI</span>
+            </header>
+            <p>Cross‑platform app connecting users with local vendors. Implemented geolocation search, reviews and ratings, and real‑time chat. Led a complete UI/UX overhaul from light to a polished dark theme.</p>
+            <ul class="tags">
+              <li>React Native</li>
+              <li>UX</li>
+              <li>Mobile</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="certifications" class="section reveal" aria-label="Certifications">
+        <div class="section-head">
+          <h2>Certifications</h2>
+          <span class="bar"></span>
+        </div>
+        <div class="cards cert-grid">
+          <article class="card cert">
+            <header>
+              <h3>NPTEL — Python for Data Science</h3>
+              <span class="meta">Issuer: NPTEL</span>
+            </header>
+            <ul class="tags">
+              <li>Python</li>
+              <li>Data Science</li>
+            </ul>
+          </article>
+          <article class="card cert">
+            <header>
+              <h3>NPTEL — Fundamentals of Algorithms: Design and Analysis</h3>
+              <span class="meta">Issuer: NPTEL</span>
+            </header>
+            <ul class="tags">
+              <li>Algorithms</li>
+              <li>DSA</li>
+            </ul>
+          </article>
+          <article class="card cert">
+            <header>
+              <h3>Simplilearn — Basics of SQL</h3>
+              <span class="meta">Issuer: Simplilearn</span>
+            </header>
+            <ul class="tags">
+              <li>SQL</li>
+              <li>Databases</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="grid">
+        <div>
+          <p class="muted">© <span id="year"></span> RAKESH R</p>
+        </div>
+        <div class="links">
+          <a href="mailto:rakeshxx125869@gmail.com">rakeshxx125869@gmail.com</a>
+          <a href="https://linkedin.com/in/rakesh-r-2263b32a1" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+          <a href="https://leetcode.com/u/Rakesh_triesto_Code/" target="_blank" rel="noreferrer noopener">LeetCode</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
+
+
